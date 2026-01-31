@@ -1,0 +1,13 @@
+aws:
+  # AWS region where Cognito User Pool is created
+  region: us-east-1
+
+cognito:
+  # Cognito User Pool ID (e.g., us-east-1_xxxxxxx)
+  user-pool-id: YOUR_COGNITO_USER_POOL_ID
+
+  # Cognito App Client ID
+  app-client-id: YOUR_APP_CLIENT_ID
+
+  # Cognito App Client Secret
+  app-client-secret: YOUR_APP_CLIENT_SECRET
